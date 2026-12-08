@@ -1,0 +1,20 @@
+{
+  "dataset": "RAVDESS speech audio",
+  "feature": "40 MFCC coefficients, padded/truncated to 130 frames",
+  "classes": [
+    "angry",
+    "calm",
+    "disgust",
+    "fearful",
+    "happy",
+    "neutral",
+    "sad",
+    "surprised"
+  ],
+  "test_accuracy": 0.6875,
+  "weighted_precision": 0.7073246242352024,
+  "weighted_recall": 0.6875,
+  "weighted_f1_score": 0.6709486450099935,
+  "classification_report": "              precision    recall  f1-score   support\n\n       angry       0.84      0.84      0.84        76\n        calm       0.53      0.97      0.68        77\n     disgust       0.74      0.87      0.80        77\n     fearful       0.78      0.49      0.60        77\n       happy       0.91      0.52      0.66        77\n     neutral       0.46      0.16      0.24        38\n         sad       0.49      0.45      0.47        77\n   surprised       0.79      0.92      0.85        77\n\n    accuracy                           0.69       576\n   macro avg       0.69      0.65      0.64       576\nweighted avg       0.71      0.69      0.67       576\n",
+  "test_samples": 576
+}
